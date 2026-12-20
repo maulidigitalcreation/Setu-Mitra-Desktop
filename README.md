@@ -2,6 +2,7 @@
 
 **Version:** `1.1.0`  
 **Platform:** Windows 10 / 11 (64-bit)  
+**Download:** [Download SetuShare-Setup-v1.1.0.zip](https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.1.0.zip)  
 **Companion Apps:**
 - **Android App:** `com.setumitra.mobile` ([Google Play Store](https://play.google.com/store/apps/details?id=com.setumitra.mobile))
 - **Setu Mitra Web PWA:** [mahaforms.in/setu-mitra](https://mahaforms.in/setu-mitra)
@@ -18,7 +19,7 @@
 ---
 
 ## Installation (Windows)
-1. Download `SetuShare-Setup-v1.1.0.zip`.
+1. Download [SetuShare-Setup-v1.1.0.zip](https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.1.0.zip).
 2. Extract the ZIP and double-click `SetuShare-Setup.exe`.
 3. Launch **Setu Share & Print** from the Desktop or Start Menu.
 4. Scan the QR code (or enter the 6-digit PIN) from the Setu Mitra Android app.
