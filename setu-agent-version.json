@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "downloadUrl": "https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.1.0.zip",
+  "version": "1.2.0",
+  "downloadUrl": "https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.2.0.zip",
   "websiteUrl": "https://mahaforms.in/setu-mitra/windows-app",
-  "releaseNotes": "Setu Share & Print v1.1.0 - Native Window, In-App Preview, Duplex Print & Print History"
+  "releaseNotes": "Setu Share & Print v1.2.0 - GUI Setup Wizard, Setu Icon, Uninstaller, System Tray & Background Mode, Sequential Print Queue, Pinned Forms, Chat Progress/Ticks/Forward, Device Rename, and Setu QuickLook (Spacebar Preview incl. PSD/AI)"
 }
