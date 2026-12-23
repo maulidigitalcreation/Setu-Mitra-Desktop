@@ -2,5 +2,5 @@
   "version": "1.2.0",
   "downloadUrl": "https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.2.0.zip",
   "websiteUrl": "https://mahaforms.in/setu-mitra/windows-app",
-  "releaseNotes": "Setu Share & Print v1.2.0 - GUI Setup Wizard, Setu Icon, Uninstaller, System Tray & Background Mode, Sequential Print Queue, Pinned Forms, Chat Progress/Ticks/Forward, Device Rename, and Setu QuickLook (Spacebar Preview incl. PSD/AI)"
+  "releaseNotes": "Setu Share & Print v1.2.0 - Universal Windows Print Spooler fallback, External-only failed print save, Generic Unicode/Marathi filename & PDF font support, WhatsApp-style chat image preview (Copy/Folder/Delete), Default Windows PDF Viewer with Verify Signature & right-click Copy/Save as Image, and QuickLook Spacebar toggle."
 }

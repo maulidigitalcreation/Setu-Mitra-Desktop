@@ -10,12 +10,14 @@
 ---
 
 ## Key Features (v1.2.0)
-- **GUI Setup Wizard & Clean Uninstaller:** Terms & Conditions, Firewall explanation (Port `41999`), Live Progress Bar, Desktop/Start Menu shortcuts, automatic old-version cleanup on upgrade, and native `Uninstall.exe` in Windows Installed Apps.
-- **System Tray & Background Mode:** Single-instance window (`SetuWindow.exe`) with System Tray icon, Background Mode notice, and clean Windows Startup entry.
-- **Instant LAN File & Chat Sharing:** WhatsApp-style inline upload progress bar, `✓` / `✓✓` delivery confirmation, Retry on failure, File Forward (`↪`) between devices, and Device Rename.
-- **Sequential Print Queue & Pinned Forms ★:** 1-by-1 sequential printing with Pause/Stop/Retry/Reprint, permanently saved **Pinned Forms ★**, and fast Windows Printer discovery with `↻ Refresh`.
-- **Setu QuickLook (`Spacebar` Preview):** Press `Spacebar` on any file in File Explorer or Desktop to preview Images, PDF, `.psd`, `.ai`, Text/Code, Video/Audio, Folders, and `.zip` archives — with 1-click **Print** and **Setu Mitra** import.
-- **Auto-Update Check:** Automatically checks `setu-agent-version.json` and notifies users when a new version is available.
+- **Universal Windows Printing Engine:** Dual print pipeline using bundled `SumatraPDF.exe` + **Windows Native Print Spooler** (`Windows.Data.Pdf` + `System.Drawing.Printing`) fallback so physical printers (Canon, Kyocera, HP, Epson, etc.) print reliably without false offline blocks. Failed prints are auto-saved to Received Files **only** for external devices (mobile/LAN), never for local PC prints.
+- **Default Windows PDF Viewer (`Setu PDF Viewer`):** Register via **Settings → Features & Quick Controls → Set as Default PDF App**. Includes page thumbnails, zoom, rotate, **Verify Digital Signature** (offline CCA India CA verification), right-click **Copy as Image / Save as Image**, 1-click **Print**, and **Open in SetuMitra**.
+- **Generic Unicode & Multi-Language Support:** Full UTF-8 filename decoding (Marathi, Hindi, and all Unicode languages) plus bundled `cmaps` and `standard_fonts` for accurate offline PDF rendering in any language.
+- **WhatsApp-Style Chat & Clean Actions:** Large inline image previews in chat with **Copy | Open in Folder | Delete** actions and a clean in-app preview modal.
+- **Setu QuickLook (`Spacebar` Preview — Toggleable, Default ON):** Press `Spacebar` on any file or folder in File Explorer or Desktop to preview PDFs, Images, `.psd`, `.ai`, Text/Code, Video/Audio, Folders, and `.zip` archives.
+- **GUI Setup Wizard & Clean Uninstaller:** Terms & Conditions, Firewall explanation (Port `41999`), Live Progress Bar, Desktop/Start Menu shortcuts, automatic old-version cleanup on upgrade, and native `Uninstall.exe`.
+- **Sequential Print Queue & Pinned Forms ★:** 1-by-1 sequential printing with Pause/Stop/Retry/Reprint, permanently saved **Pinned Forms ★**, and fast Windows Printer discovery.
+- **Auto-Update Check:** Checks `setu-agent-version.json` and notifies users when a new version is available.
 
 ---
 
