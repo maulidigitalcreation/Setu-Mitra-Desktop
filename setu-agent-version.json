@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "downloadUrl": "https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.2.2.zip",
+  "version": "1.2.3",
+  "downloadUrl": "https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.2.3.zip",
   "websiteUrl": "https://mahaforms.in/setu-mitra/windows-app",
-  "releaseNotes": "Setu Share & Print v1.2.2 - Prevents duplicate print fallback/retry after a job is already spooled, plus all v1.2.1 improvements (Universal Windows Print Spooler fallback, Unicode/Marathi filename & PDF font support, Default Windows PDF Viewer with Verify Signature, and WhatsApp-style chat preview)."
+  "releaseNotes": "Setu Share & Print v1.2.3 - Auto-built Windows Desktop Agent release."
 }
