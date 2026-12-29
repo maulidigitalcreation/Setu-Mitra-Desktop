@@ -28,3 +28,4 @@
 3. Accept the Terms & Conditions, review Firewall permission, and click **Install**.
 4. Scan the QR code (or enter the 6-digit PIN) from the Setu Mitra Android app.
 
+
