@@ -1,15 +1,15 @@
 # Setu Share & Print (Windows Desktop Agent)
 
-**Version:** `1.3.0`  
+**Version:** `1.3.1`  
 **Platform:** Windows 10 / 11 (64-bit)  
-**Download:** [Download SetuShare-Setup-v1.3.0.zip](https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.3.0.zip)  
+**Download:** [Download SetuShare-Setup-v1.3.1.zip](https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.3.1.zip)  
 **Companion Apps:**
 - **Android App:** `com.setumitra.mobile` ([Google Play Store](https://play.google.com/store/apps/details?id=com.setumitra.mobile))
 - **Setu Mitra Web PWA:** [mahaforms.in/setu-mitra](https://mahaforms.in/setu-mitra)
 
 ---
 
-## Key Features (v1.3.0)
+## Key Features (v1.3.1)
 - **Duplicate Print Protection (New in v1.2.2):** Prevents automatic fallback/retry from printing a duplicate copy once a job has already been spooled to the printer (`alreadySpooled` safeguard).
 - **Universal Windows Printing Engine:** Dual print pipeline using bundled `SumatraPDF.exe` + **Windows Native Print Spooler** (`Windows.Data.Pdf` + `System.Drawing.Printing`) fallback so physical printers (Canon, Kyocera, HP, Epson, etc.) print reliably without false offline blocks. Failed prints are auto-saved to Received Files **only** for external devices (mobile/LAN), never for local PC prints.
 - **Default Windows PDF Viewer (`Setu PDF Viewer`):** Register via **Settings → Features & Quick Controls → Set as Default PDF App**. Includes page thumbnails, zoom, rotate, **Verify Digital Signature** (offline CCA India CA verification), right-click **Copy as Image / Save as Image**, 1-click **Print**, and **Open in SetuMitra**.
@@ -23,10 +23,11 @@
 ---
 
 ## Installation (Windows)
-1. Download [SetuShare-Setup-v1.3.0.zip](https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.3.0.zip).
+1. Download [SetuShare-Setup-v1.3.1.zip](https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.3.1.zip).
 2. Extract the ZIP and double-click `SetuShare-Setup.exe`.
 3. Accept the Terms & Conditions, review Firewall permission, and click **Install**.
 4. Scan the QR code (or enter the 6-digit PIN) from the Setu Mitra Android app.
+
 
 
 
