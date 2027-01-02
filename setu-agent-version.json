@@ -1,6 +1,10 @@
 {
-  "version": "1.3.3",
-  "downloadUrl": "https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.3.3.zip",
+  "version": "1.3.4",
+  "downloadUrl": "https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/SetuShare-Setup-v1.3.4.zip",
+  "patchUrl": "https://github.com/maulidigitalcreation/Setu-Mitra-Desktop/raw/main/agent-patch.zip",
+  "patchSha256": "edbb03d3ed7ad04ce2025ec0f1434ec1bfd9e886231c5aa2f720cd8a10f1d1a0",
+  "minBaseVersion": "1.3.4",
+  "requiresFullInstaller": false,
   "websiteUrl": "https://mahaforms.in/setu-mitra/windows-app",
-  "releaseNotes": "Setu Share & Print v1.3.3 - Auto-built Windows Desktop Agent release."
+  "releaseNotes": "Setu Share & Print v1.3.4 - Real-time SSE upgrade & fast 1MB patch updates."
 }
